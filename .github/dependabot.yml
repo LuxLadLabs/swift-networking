@@ -1,0 +1,12 @@
+# Grouped weekly updates (docs/repo-setup.md §2). WP09 adds swift when Package.swift lands.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]

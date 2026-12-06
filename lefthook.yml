@@ -1,0 +1,8 @@
+# Pre-commit hooks (docs/repo-setup.md §3.1): the shared fast checks from
+# luxladlabs/.github, plus this repository's formatters once they exist (WP01).
+# Install: brew install lefthook gitleaks typos-cli && lefthook install
+remotes:
+  - git_url: https://github.com/luxladlabs/.github
+    ref: main
+    configs:
+      - configs/lefthook-base.yml

@@ -1,0 +1,14 @@
+name: nightly
+
+on:
+  schedule:
+    - cron: "17 7 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  osv-scanner:
+    uses: luxladlabs/.github/.github/workflows/osv-scanner.yml@main
+    permissions:
+      contents: read
