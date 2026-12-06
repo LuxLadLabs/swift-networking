@@ -6,3 +6,7 @@ request ids, redacted logging), and RFC 9457 problem details decoded into typed 
 No outside dependencies.
 
 Products: `LuxLadNetworking` and `LuxLadNetworkingTesting`. Not yet released.
+
+## Licence
+
+Apache-2.0. See [LICENSE](LICENSE).
